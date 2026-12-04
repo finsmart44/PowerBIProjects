@@ -4,7 +4,7 @@ We can see Sales analysis by Customer, Date, Product, SalesRep and Region.
 
 # Sales Data Model
 
-<img width="1044" height="658" alt="image" src="https://github.com/user-attachments/assets/be568fee-787a-42f9-b03f-08df079a02bf" />
+<img width="1083" height="647" alt="image" src="https://github.com/user-attachments/assets/8344199b-59bc-4fe8-b9da-10cd45173b2c" />
 
 
 # Product Profit over time
