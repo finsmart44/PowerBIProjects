@@ -1,6 +1,7 @@
 ## SalesReport
 This is demo project with artificial data.
-We can see Sales analysis by Customer, Date, Product, SalesRep and Region.
+We can see in the file Sales analysis by Customer, Date, Product, SalesRep and Region.
+Here is shown some interesting key points.
 
 # Sales Data Model
 
