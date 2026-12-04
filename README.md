@@ -2,6 +2,11 @@
 This is demo project with artificial data.
 We can see Sales analysis by Customer, Date, Product, SalesRep and Region.
 
+# Sales Data Model
+
+<img width="1044" height="658" alt="image" src="https://github.com/user-attachments/assets/be568fee-787a-42f9-b03f-08df079a02bf" />
+
+
 # Product Profit over time
 
 <img width="527" height="222" alt="image" src="https://github.com/user-attachments/assets/f2fcd218-df84-4c41-94ac-925b9ef6ed61" />
